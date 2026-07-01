@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/arterialist/ardkit-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/arterialist/ardkit-ts/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/ardkit-ai.svg)](https://www.npmjs.com/package/ardkit-ai)
+[![Docs](https://img.shields.io/badge/docs-ardkit-blue.svg)](https://arterialist.github.io/ardkit-ts/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Spec: ai-catalog 1.0](https://img.shields.io/badge/ARD%20spec-1.0-success.svg)](https://agenticresourcediscovery.org/spec/)
 

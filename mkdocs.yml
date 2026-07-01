@@ -1,0 +1,32 @@
+site_name: ardkit (TypeScript)
+site_description: ARD (Agentic Resource Discovery) publisher & registry toolkit for Next.js / MCP / A2A
+site_url: https://arterialist.github.io/ardkit-ts/
+repo_url: https://github.com/arterialist/ardkit-ts
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - content.code.copy
+    - navigation.sections
+    - navigation.top
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - tables
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - Adapters: adapters.md
+  - Registry: registry.md
+  - Concepts: concepts.md
