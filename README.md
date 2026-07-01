@@ -17,9 +17,6 @@ publisher (and, optionally, a search registry) in a few lines.
 npm install ardkit-ai       # or pnpm add ardkit-ai / yarn add ardkit-ai
 ```
 
-> The npm package is **`ardkit-ai`** (the bare name `ardkit` was already taken);
-> import from `ardkit-ai` (and `ardkit-ai/next`, `ardkit-ai/adapters`).
-
 ## Quickstart — publish
 
 ```ts
