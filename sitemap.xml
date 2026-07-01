@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://arterialist.github.io/ardkit-ts/</loc>
+         <lastmod>2026-07-01</lastmod>
+    </url>
+    <url>
+         <loc>https://arterialist.github.io/ardkit-ts/adapters/</loc>
+         <lastmod>2026-07-01</lastmod>
+    </url>
+    <url>
+         <loc>https://arterialist.github.io/ardkit-ts/concepts/</loc>
+         <lastmod>2026-07-01</lastmod>
+    </url>
+    <url>
+         <loc>https://arterialist.github.io/ardkit-ts/quickstart/</loc>
+         <lastmod>2026-07-01</lastmod>
+    </url>
+    <url>
+         <loc>https://arterialist.github.io/ardkit-ts/registry/</loc>
+         <lastmod>2026-07-01</lastmod>
+    </url>
+</urlset>
